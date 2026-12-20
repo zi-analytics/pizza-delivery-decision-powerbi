@@ -1,0 +1,19 @@
+Pizza Delivery Decision: In-House Rider or Delivery Platform?
+Copyright (c) 2026 Zurie Ismail
+
+The dashboard (Pizza_Delivery_Decision.pbix), the screenshots, the README and the documentation in this repository are licensed under the
+Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International licence (CC BY-NC-ND 4.0).
+
+You may share the work, in any format, if you:
+- give credit to Zurie Ismail, and
+- do not use it for commercial purposes, and
+- do not change, remix or build on it.
+
+Full licence text: https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+Summary: https://creativecommons.org/licenses/by-nc-nd/4.0/
+
+Exception: the raw data files in 01_raw_datasets are not covered by this licence.
+They keep the licences of their original sources:
+- Pizza orders (orders.csv, order_details.csv, pizzas.csv, pizza_types.csv): CC0. Source: Kaggle, Pizza Place Sales.
+- Fuel prices (fuelprice.csv): CC BY 4.0. Credit: data.gov.my.
+See 04_docs/data-sources.md for details.
