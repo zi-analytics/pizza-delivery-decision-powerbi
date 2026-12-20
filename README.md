@@ -24,7 +24,7 @@ Settings: 30% delivery share, 1 rider, $15 rider pay per hour, 25% commission.
 - **Best case: Mon-Thu at 12.** In-house $6.10 per order, platform $10.96. Saving: $4.87.
 - **Worst case: Sun at 12.** In-house $12.38, platform $11.89. Platform is cheaper by $0.49.
 - **Rider pay decides the result, not fuel.** At $25 an hour, only Mon-Thu at 12 still favours in-house. Fuel adds $0.15 to $0.26 per delivery.
-- **One rider runs out of capacity** when delivery share goes above 50%.
+- **One rider runs out of capacity** when delivery share goes 50% and above.
 
 ## How to use it
 
